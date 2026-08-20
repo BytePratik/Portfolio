@@ -467,6 +467,7 @@ button:focus-visible {
   .hero {
     min-height: 42rem;
     height: 100dvh;
+     touch-action: pan-y;
   }
 
   .hero-nav {
