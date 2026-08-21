@@ -52,7 +52,8 @@ a {
   height: 100dvh;
   width: 100%;
   background: var(--paper);
-  touch-action: none;
+  /* touch-action: none; */
+  touch-action:pan-y;
   --reveal-x: -999px;
   --reveal-y: -999px;
   --reveal-radius: 0px;

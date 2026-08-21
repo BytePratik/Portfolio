@@ -93,14 +93,14 @@ export default function GlassHero() {
   const handlePointerDown = (e: React.PointerEvent<HTMLElement>) => {
     if (e.pointerType === "mouse") return;
     trackingRef.current = true;
-    const el = heroRef.current;
-    if (el && "setPointerCapture" in el) {
-      try {
-        el.setPointerCapture(e.pointerId);
-      } catch {
-        // Pointer capture not supported for this pointer type; safe to ignore.
-      }
-    }
+    // const el = heroRef.current;
+    // if (el && "setPointerCapture" in el) {
+    //   try {
+    //     el.setPointerCapture(e.pointerId);
+    //   } catch {
+    //     // Pointer capture not supported for this pointer type; safe to ignore.
+    //   }
+    // }
     setPointImmediate(e.clientX, e.clientY);
     targetRadiusRef.current = MOBILE_RADIUS;
   };
