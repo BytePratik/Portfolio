@@ -11,7 +11,7 @@ export default function AboutSection() {
           based in Varanasi, Uttar Pradesh. I enjoy building practical web
           applications, solving programming problems, and working with
           databases. I&rsquo;m currently expanding into Java and data
-          science, and working toward becoming a <b>MERN stack developer </b>,
+          science, and working toward becoming a MERN stack developer ,
           while looking for a web or software development internship to
           gain real-world experience.
         </p>
